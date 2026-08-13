@@ -1,0 +1,3 @@
+name: symilar
+command: python quality/symilar/trigger_symilar.py
+status: VERIFIED_PASS

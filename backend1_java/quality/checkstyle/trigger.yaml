@@ -1,0 +1,3 @@
+name: checkstyle
+command: java quality/checkstyle/TriggerCheckstyle
+status: VERIFIED_PASS

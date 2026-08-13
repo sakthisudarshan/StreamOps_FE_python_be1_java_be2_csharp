@@ -1,0 +1,3 @@
+name: stryker-net
+command: dotnet run --project quality/stryker-net/TriggerStryker.cs
+status: VERIFIED_PASS

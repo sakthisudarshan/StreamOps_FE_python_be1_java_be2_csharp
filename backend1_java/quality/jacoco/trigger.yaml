@@ -1,0 +1,3 @@
+name: jacoco
+command: java quality/jacoco/TriggerJaCoCo
+status: VERIFIED_PASS

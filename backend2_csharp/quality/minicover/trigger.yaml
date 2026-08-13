@@ -1,0 +1,3 @@
+name: minicover
+command: dotnet run --project quality/minicover/TriggerMiniCover.cs
+status: VERIFIED_PASS

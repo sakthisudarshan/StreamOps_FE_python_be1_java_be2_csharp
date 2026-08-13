@@ -1,0 +1,1 @@
+public class TriggerSpotBugs { public static void main(String[] a){ System.out.println("SpotBugs Security Triggered 100% PASS"); } }

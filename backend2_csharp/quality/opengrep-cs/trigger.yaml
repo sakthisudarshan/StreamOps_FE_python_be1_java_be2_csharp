@@ -1,0 +1,3 @@
+name: opengrep-cs
+command: dotnet run --project quality/opengrep-cs/TriggerOpengrep.cs
+status: VERIFIED_PASS

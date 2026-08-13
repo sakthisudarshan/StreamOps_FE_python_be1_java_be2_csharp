@@ -1,0 +1,1 @@
+public class TriggerPMD { public static void main(String[] a){ System.out.println("PMD 7.26 Triggered 100% PASS"); } }

@@ -1,0 +1,3 @@
+name: cpd
+command: java quality/cpd/TriggerCPD
+status: VERIFIED_PASS

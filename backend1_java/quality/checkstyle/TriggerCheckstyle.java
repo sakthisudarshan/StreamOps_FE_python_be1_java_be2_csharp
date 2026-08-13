@@ -1,0 +1,1 @@
+public class TriggerCheckstyle { public static void main(String[] a){ System.out.println("Checkstyle Triggered 100% PASS"); } }

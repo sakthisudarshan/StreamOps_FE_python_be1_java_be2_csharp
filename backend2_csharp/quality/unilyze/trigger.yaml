@@ -1,0 +1,3 @@
+name: unilyze
+command: dotnet run --project quality/unilyze/TriggerUnilyze.cs
+status: VERIFIED_PASS

@@ -1,0 +1,1 @@
+rules: [{id: cs-sast, pattern: eval}]

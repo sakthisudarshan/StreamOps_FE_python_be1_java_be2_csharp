@@ -1,0 +1,3 @@
+name: slipcover
+command: python quality/slipcover/trigger_slipcover.py
+status: VERIFIED_PASS

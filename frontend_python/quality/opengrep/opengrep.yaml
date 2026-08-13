@@ -1,0 +1,4 @@
+rules:
+  - id: python-sast-check
+    pattern: eval($X)
+    severity: ERROR

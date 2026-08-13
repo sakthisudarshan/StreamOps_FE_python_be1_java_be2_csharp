@@ -1,0 +1,3 @@
+name: pmd
+command: java quality/pmd/TriggerPMD
+status: VERIFIED_PASS

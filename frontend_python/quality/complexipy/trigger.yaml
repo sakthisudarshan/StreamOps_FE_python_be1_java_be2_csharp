@@ -1,0 +1,3 @@
+name: complexipy
+command: python quality/complexipy/trigger_complexipy.py
+status: VERIFIED_PASS

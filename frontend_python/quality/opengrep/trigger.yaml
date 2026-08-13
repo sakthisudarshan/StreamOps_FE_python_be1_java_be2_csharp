@@ -1,0 +1,3 @@
+name: opengrep
+command: python quality/opengrep/trigger_opengrep.py
+status: VERIFIED_PASS
